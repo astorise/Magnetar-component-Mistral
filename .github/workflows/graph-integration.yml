@@ -25,6 +25,8 @@ jobs:
       - name: Build Component Model artifact
         run: cargo +1.100.0 build --locked --release --target wasm32-wasip2
       - name: Install wasm-tools
-        uses: taiki-e/install-action@49a1f663e3f540ef8bd63b8ebede760162738b96 # wasm-tools
+        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
+        with:
+          tool: wasm-tools
       - name: Validate Component Model artifact
         run: wasm-tools validate target/wasm32-wasip2/release/magnetar_component_mistral.wasm --features component-model
