@@ -25,7 +25,7 @@ jobs:
       - name: Build Component Model artifact
         run: cargo +1.100.0 build --locked --release --target wasm32-wasip2
       - name: Install wasm-tools
-        uses: taiki-e/install-action@4fead11d320dd82fe0017341561c0da863a5896b # v2.91.7
+        uses: taiki-e/install-action@81b89d44df846439960c6ad4e5581e1a72ab5ba7 # v2.91.16
         with:
           tool: wasm-tools
       - name: Validate Component Model artifact
